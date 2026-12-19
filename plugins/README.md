@@ -10,6 +10,7 @@ itself, or download it from the [latest release](https://github.com/Subirac/corv
 | [Math preview](math-preview-1.3.0.zip) | 1.3.0 | While the caret is inside maths, a small window shows it as the Preview will draw it, and redraws it as you type. A Maths tab lists every piece of maths in the document; Select Next/Previous Maths steps through them; Wrap Selection in $ makes maths. Its Options… set where the window opens, its size and its colours. |
 | [Header shift](header-shift-2.0.0.zip) | 2.0.0 | Promotes or demotes the selected headings, `#` and underlined alike: Format ▸ Shift Selected Headers ▸ Left and Right, ⌥⌘[ and ⌥⌘]. Its Options… choose what happens when a heading cannot move, and whether its subheadings move with it. Needs **Corvus 0.6.0**. |
 | [Smart pairs](smart-pairs-1.0.0.zip) | 1.0.0 | Type `**`, `$` or `(` and the closing is written too, with the caret between. Tab steps out past it, Shift-Tab makes room inside. The format shortcuts do the same with nothing selected. The pairs are yours: `~/.corvus/smart-pairs.txt`, one pair per line, the opening and closing text divided by a vertical bar. |
+| [Corvus Quill](corvus-quill-0.4.1.zip) | 0.4.1 | A Quill tab beside the text shows the document's images and the drawings waiting in the Quill inbox (`~/Documents/Corvus Quill`) as thumbnails. Drag one into the text and Corvus copies it into the document's image folder and writes the link. Rename an image (its links follow), show it in the Finder or move it to the Trash from the tab. Pairs with the Corvus Quill iPad app, which is still in testing. Needs **Corvus 0.6.5**. |
 
 ## Installing one
 
@@ -30,6 +31,24 @@ signing. A document can never make Corvus run a plugin.
 
 **Had Tree lists 1.0.0?** It was not signed, so Corvus 0.5.2 stops loading it (Settings says
 why). Install 1.0.1 from the table above; it replaces 1.0.0 and works at once.
+
+## Using Corvus Quill
+
+Open a saved document, then the Quill tab: **Window ▸ Quill List**, or the feather icon in the
+right-hand panel. The tab has two parts, **This document** (the images it uses) and **Quill** (the
+inbox). Click a part's title to fold it, and drag the line between them to share the height.
+
+- **Drag a thumbnail into the text** for an image link where you drop it. Hold ⌘⌥ while dropping
+  for the bare file name instead.
+- The first time, Corvus asks which folder the document's images go in and writes it into the
+  document's metadata (`Image Base Path`). A drawing with the same name as one already there asks
+  **Keep Both** or **Replace**.
+- Put any drawing in `~/Documents/Corvus Quill` and it appears in the inbox. Files dragged from
+  the Finder straight onto the text are placed by Corvus itself, with or without Quill.
+- **Pair iPad…** (in the tab, or File ▸ Corvus Quill) is for the Corvus Quill iPad app, which is
+  not yet public.
+
+Quill 0.4 needs Corvus 0.6.5: in an older Corvus, Settings says why it cannot start.
 
 ## Using Tree lists
 
